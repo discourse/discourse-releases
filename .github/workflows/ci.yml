@@ -50,3 +50,5 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Run Tests
         run: pnpm build:data && pnpm test
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
